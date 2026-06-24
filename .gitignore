@@ -1,0 +1,26 @@
+# Object files and executables
+*.o
+*.exe
+minired
+test_sds
+test_list
+test_dict
+test_skiplist
+test_zset
+test_resp
+test_store
+test_rdb
+test_expiry
+test_commands
+
+# Temporary files and snapshots
+*.tmp
+*.rdb
+/tmp/
+
+# IDE/System files
+.vscode/
+.idea/
+.gemini/
+.DS_Store
+Thumbs.db
