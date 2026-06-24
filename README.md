@@ -1,4 +1,4 @@
-# MiniRed — Phase 2: Full Command Set, All Data Types, Expiration
+# MiniRed (ADBMS Final Project) — Phase 2: Full Command Set, All Data Types, Expiration
 
 ## Build
 
